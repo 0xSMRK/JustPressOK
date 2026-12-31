@@ -10,13 +10,17 @@ import android.os.Looper
 import android.view.View
 import android.view.WindowManager
 import android.widget.TextView
+import androidx.annotation.OptIn
 import androidx.media3.common.AudioAttributes
 import androidx.media3.common.C
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MimeTypes
 import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
+import androidx.media3.common.util.UnstableApi
+import androidx.media3.datasource.DefaultHttpDataSource
 import androidx.media3.exoplayer.ExoPlayer
+import androidx.media3.exoplayer.source.DefaultMediaSourceFactory
 import androidx.media3.ui.PlayerView
 
 /** Plays a live stream full screen and keeps trying until the picture is back. */
@@ -36,6 +40,7 @@ class PlayerActivity : Activity() {
         message = findViewById(R.id.message)
     }
 
+    @OptIn(UnstableApi::class)
     override fun onStart() {
         super.onStart()
         attempt = 0
@@ -43,7 +48,9 @@ class PlayerActivity : Activity() {
             .setUsage(C.USAGE_MEDIA)
             .setContentType(C.AUDIO_CONTENT_TYPE_MOVIE)
             .build()
-        player = ExoPlayer.Builder(this).setAudioAttributes(audio, true).build().also {
+        // By default, a playlist could also point to files on the device or to the data of other apps.
+        val network = DefaultMediaSourceFactory(DefaultHttpDataSource.Factory())
+        player = ExoPlayer.Builder(this, network).setAudioAttributes(audio, true).build().also {
             findViewById<PlayerView>(R.id.player).player = it
             it.addListener(listener)
             it.playWhenReady = true
