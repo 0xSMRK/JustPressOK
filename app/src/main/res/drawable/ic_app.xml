@@ -1,9 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- The letters OK: a button, and a K made of a bar and a triangle. Same drawing as docs/images/logo.svg. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="48dp"
     android:height="48dp"
-    android:viewportWidth="48"
-    android:viewportHeight="48">
-    <path android:fillColor="#FFD54F" android:pathData="M24,2a22,22 0,1 0,0 44a22,22 0,1 0,0 -44z" />
-    <path android:fillColor="#101418" android:pathData="M18,14v20l17,-10z" />
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <path android:fillColor="#101418" android:pathData="M22,0h56a22,22 0,0 1,22 22v56a22,22 0,0 1,-22 22h-56a22,22 0,0 1,-22 -22v-56a22,22 0,0 1,22 -22z" />
+    <group android:scaleX="0.86" android:scaleY="0.86" android:translateX="7.86" android:translateY="7">
+        <path android:fillColor="#FFD54F" android:pathData="M28,29a21,21 0,1 0,0 42a21,21 0,1 0,0 -42z" />
+        <path android:pathData="M59,31v38" android:strokeColor="#FFFFFF" android:strokeLineCap="round" android:strokeWidth="9" />
+        <path android:fillColor="#FFFFFF" android:pathData="M69,50L89,33v34z" android:strokeColor="#FFFFFF" android:strokeLineJoin="round" android:strokeWidth="6" />
+    </group>
 </vector>

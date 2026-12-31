@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 100 100">
+  <title>JustPressOK</title>
+  <rect width="100" height="100" rx="22" fill="#101418"/>
+  <g transform="translate(7.86 7) scale(0.86)">
+    <circle cx="28" cy="50" r="21" fill="#FFD54F"/>
+    <path d="M59 31v38" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
+    <path d="M69 50L89 33v34z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+</svg>

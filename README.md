@@ -1,3 +1,5 @@
+<img src="docs/images/logo.svg" alt="" width="96">
+
 # JustPressOK
 
 A TV home screen for people who just want to watch TV: a few big tiles, press OK, the picture is there.
