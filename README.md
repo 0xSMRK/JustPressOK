@@ -115,6 +115,7 @@ Only use streams you are allowed to watch, and check the terms of the broadcaste
 
 For broadcasters whose stream only runs on their own page. The helper opens the tile once and answers the cookie question.
 Not every page works on a TV, so try it before you hand the stick over.
+Only use pages you trust: a page can lead to other https pages, and the app does not show the address.
 
 ### Logos
 

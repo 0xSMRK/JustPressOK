@@ -3,6 +3,7 @@ package justpressok.tv
 import android.annotation.SuppressLint
 import android.app.Activity
 import android.app.AlertDialog
+import android.content.ActivityNotFoundException
 import android.content.Intent
 import android.graphics.drawable.GradientDrawable
 import android.os.Build
@@ -192,9 +193,7 @@ class HomeActivity : Activity() {
             TileKind.HLS -> PlayerActivity.intent(this, tile.target)
             TileKind.WEB -> WebActivity.intent(this, tile.target)
         }
-        if (intent != null) {
-            startActivity(intent)
-        } else {
+        if (intent == null || !start(intent)) {
             val dialog = AlertDialog.Builder(this)
                 .setMessage(getString(R.string.tile_unavailable, tile.title))
                 .setPositiveButton(R.string.ok, null)
@@ -203,6 +202,16 @@ class HomeActivity : Activity() {
             dialog.findViewById<TextView>(android.R.id.message)?.textSize = 30f
             dialog.getButton(AlertDialog.BUTTON_POSITIVE).textSize = 30f
         }
+    }
+
+    /** False if the app is gone or does not let others start it. A crash here would also end the Home button service. */
+    private fun start(intent: Intent): Boolean = try {
+        startActivity(intent)
+        true
+    } catch (_: ActivityNotFoundException) {
+        false
+    } catch (_: SecurityException) {
+        false
     }
 
     private fun openSetup() = startActivity(Intent(this, SetupActivity::class.java))

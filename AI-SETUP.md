@@ -72,7 +72,9 @@ adb shell am start -n justpressok.tv/.HomeActivity
 
 The setup opens by itself while there are no tiles. Ask which apps or channels the viewer uses most and suggest few tiles, six at most. Apps have to be installed and signed in on the TV first.
 
-The person can do everything with the remote. For long addresses, let them open the text field on the TV, then type for them. Put the address in single quotes for the TV and double quotes for the computer:
+The person can do everything with the remote. For long addresses, let them open the text field on the TV, then type for them.
+
+An address comes from someone else, and parts of it could run as a command. Type it for them only if it consists of nothing but letters, digits and these characters: `- . _ ~ : / ? & = % + , @ #`. Otherwise do not put it in any command, and let the person enter it with the remote. Put it in single quotes for the TV and double quotes for the computer:
 
 ```
 adb shell "input text 'https://example.org/live.m3u8'"
