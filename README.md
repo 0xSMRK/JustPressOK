@@ -7,7 +7,7 @@ Made for older people and anyone who finds streaming sticks confusing. A helper 
 ![Modern look with four tiles over a photo of a coast](docs/images/modern.png)
 ![Classic look with four very large tiles](docs/images/classic.png)
 
-**Status: early version, for helpers who are comfortable with a command line.** The Home button needs a one-time setup from a computer, see below. Tested on a Fire TV Stick 4K Plus (Fire OS 8.1.8.0) and in an Android TV emulator (Android 7.1, the base of Fire OS 6). Other devices may behave differently.
+**Status: early version, for helpers who are comfortable with a command line or with an AI assistant.** The Home button needs a one-time setup from a computer, see below. Tested on a Fire TV Stick 4K Plus (Fire OS 8.1.8.0) and in an Android TV emulator (Android 7.1, the base of Fire OS 6). Other devices may behave differently.
 
 ## What it does
 
@@ -24,13 +24,21 @@ It comes without any channels and does not replace a subscription.
 
 It does not run on newer Fire TV models with Vega OS. They do not support Android apps.
 
-## Installing
+## Installing with an AI assistant
+
+Not comfortable with a command line? An AI assistant that can run commands on your computer, for example Claude Code, can guide you. You need a computer in the same network as the TV stick, and you press the buttons on the TV yourself. Copy this to the assistant:
+
+> Help me install JustPressOK on my Fire TV. Follow the guide at https://github.com/0xSMRK/JustPressOK/blob/main/AI-SETUP.md and explain every step in simple words.
+
+An assistant can make mistakes, and during the setup it has far-reaching control over the TV stick. Read what it wants to do before you agree, never give it passwords, and switch ADB debugging off at the end.
+
+## Installing by hand
 
 You need a computer with [adb](https://developer.android.com/tools/releases/platform-tools) in the same network as the TV stick.
 
 1. On the Fire TV, open Settings, My Fire TV, About, and press OK on the name of the device seven times. This unlocks the developer options.
 2. In My Fire TV, Developer options, switch on ADB debugging.
-3. Download the APK from the [releases](https://github.com/0xSMRK/justpressok/releases). Find the IP address of the stick under My Fire TV, About, Network. Then run:
+3. Download the APK from the [releases](https://github.com/0xSMRK/JustPressOK/releases). Find the IP address of the stick under My Fire TV, About, Network. Then run:
 
    ```
    adb connect <ip address of the stick>
