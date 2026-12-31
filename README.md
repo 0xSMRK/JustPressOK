@@ -26,27 +26,27 @@ It does not run on newer Fire TV models with Vega OS. They do not support Androi
 
 ## What has been tested
 
-Version 0.1.0, as of 31 December 2026:
+Version 0.1.1, as of 31 December 2026:
 
 | | Fire TV Stick 4K Plus, Fire OS 8.1.8.0 (Android 11) | Android TV emulator, Android 7.1 (base of Fire OS 6) |
 |---|---|---|
 | Update with `adb install -r`, tiles stay | Yes | Not tested |
-| Tiles for installed apps | Yes | Earlier build |
+| Tiles for installed apps | Earlier build | Earlier build |
 | Live streams (HLS, 720p) | Yes | Not tested |
 | Web pages | Earlier build, one page | Not tested |
-| Both looks | Earlier build | Yes |
+| Both looks | Earlier build | Earlier build |
 | All background photos | Earlier build | Earlier build |
-| Logo search | Yes | Earlier build |
+| Logo search | Earlier build | Earlier build |
 | Home button brings the tiles back | Yes | Not possible, no Amazon home screen |
-| Tiles appear after a restart | Yes | Not tested |
+| Tiles appear after a restart | Earlier build | Not tested |
 | Home button after two days of standby | Earlier build | Not tested |
-| Setup in German | Yes | Not tested |
-| Setup in Spanish | Not tested | Yes |
+| Setup in German | Earlier build | Not tested |
+| Setup in Spanish | Not tested | Earlier build |
 | Setup in English | Not tested | Not tested |
 | Sound | Not tested | Not tested |
 | Screen readers | Not tested | Not tested |
 
-"Earlier build" means a development build from the days before the release. No other Fire TV models have been tested.
+"Earlier build" means version 0.1.0 or a development build from the days before. No other Fire TV models have been tested.
 
 If you try another device, please open an [issue](https://github.com/0xSMRK/JustPressOK/issues) with the model, the Fire OS version and what worked.
 
@@ -68,7 +68,7 @@ You need a computer with [adb](https://developer.android.com/tools/releases/plat
 
    ```
    adb connect <ip address of the stick>
-   adb install justpressok-0.1.0.apk
+   adb install justpressok-0.1.1.apk
    ```
 
    Confirm the question on the TV.
