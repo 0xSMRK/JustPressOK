@@ -26,12 +26,12 @@ It does not run on newer Fire TV models with Vega OS. They do not support Androi
 
 ## What has been tested
 
-Version 0.1.1, as of 31 December 2026:
+Version 0.1.2, as of 31 December 2026:
 
 | | Fire TV Stick 4K Plus, Fire OS 8.1.8.0 (Android 11) | Android TV emulator, Android 7.1 (base of Fire OS 6) |
 |---|---|---|
 | Update with `adb install -r`, tiles stay | Yes | Not tested |
-| Tiles for installed apps | Earlier build | Earlier build |
+| Tiles for installed apps | Yes | Earlier build |
 | Live streams (HLS, 720p) | Yes | Not tested |
 | Web pages | Earlier build, one page | Not tested |
 | Both looks | Earlier build | Earlier build |
@@ -46,7 +46,7 @@ Version 0.1.1, as of 31 December 2026:
 | Sound | Not tested | Not tested |
 | Screen readers | Not tested | Not tested |
 
-"Earlier build" means version 0.1.0 or a development build from the days before. No other Fire TV models have been tested.
+"Earlier build" means version 0.1.0 or 0.1.1, or a development build from the days before. No other Fire TV models have been tested.
 
 If you try another device, please open an [issue](https://github.com/0xSMRK/JustPressOK/issues) with the model, the Fire OS version and what worked.
 
@@ -68,7 +68,7 @@ You need a computer with [adb](https://developer.android.com/tools/releases/plat
 
    ```
    adb connect <ip address of the stick>
-   adb install justpressok-0.1.1.apk
+   adb install justpressok-0.1.2.apk
    ```
 
    Confirm the question on the TV.
