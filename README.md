@@ -2,7 +2,7 @@
 
 # JustPressOK
 
-A TV home screen for people who just want to watch TV: a few big tiles, press OK, the picture is there.
+A TV home screen for people who just want to watch TV: a few big tiles, press OK, and it plays.
 
 Made for older people and anyone who finds streaming sticks confusing. A helper sets it up once, the viewer never sees a menu.
 
