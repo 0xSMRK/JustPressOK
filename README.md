@@ -7,7 +7,7 @@ Made for older people and anyone who finds streaming sticks confusing. A helper 
 ![Modern look with four tiles over a photo of a coast](docs/images/modern.png)
 ![Classic look with four very large tiles](docs/images/classic.png)
 
-**Status: early version, for helpers who are comfortable with a command line or with an AI assistant.** The Home button needs a one-time setup from a computer, see below. Tested on a Fire TV Stick 4K Plus (Fire OS 8.1.8.0) and in an Android TV emulator (Android 7.1, the base of Fire OS 6). Other devices may behave differently.
+**Status: early version, for helpers who are comfortable with a command line or with an AI assistant.** The Home button needs a one-time setup from a computer, see below. See [what has been tested](#what-has-been-tested) and on which device.
 
 ## What it does
 
@@ -23,6 +23,32 @@ Made for older people and anyone who finds streaming sticks confusing. A helper 
 It comes without any channels and does not replace a subscription.
 
 It does not run on newer Fire TV models with Vega OS. They do not support Android apps.
+
+## What has been tested
+
+Version 0.1.0, as of 31 December 2026:
+
+| | Fire TV Stick 4K Plus, Fire OS 8.1.8.0 (Android 11) | Android TV emulator, Android 7.1 (base of Fire OS 6) |
+|---|---|---|
+| Update with `adb install -r`, tiles stay | Yes | Not tested |
+| Tiles for installed apps | Yes | Earlier build |
+| Live streams (HLS, 720p) | Yes | Not tested |
+| Web pages | Earlier build, one page | Not tested |
+| Both looks | Earlier build | Yes |
+| All background photos | Earlier build | Earlier build |
+| Logo search | Yes | Earlier build |
+| Home button brings the tiles back | Yes | Not possible, no Amazon home screen |
+| Tiles appear after a restart | Yes | Not tested |
+| Home button after two days of standby | Earlier build | Not tested |
+| Setup in German | Yes | Not tested |
+| Setup in Spanish | Not tested | Yes |
+| Setup in English | Not tested | Not tested |
+| Sound | Not tested | Not tested |
+| Screen readers | Not tested | Not tested |
+
+"Earlier build" means a development build from the days before the release. No other Fire TV models have been tested.
+
+If you try another device, please open an [issue](https://github.com/0xSMRK/JustPressOK/issues) with the model, the Fire OS version and what worked.
 
 ## Installing with an AI assistant
 
