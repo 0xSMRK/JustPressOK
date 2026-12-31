@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The stroke is centred on a path inset by 2dp: radius 10dp gives an outer edge of 12dp,
+     the corner radius of the tile in HomeActivity.kt. Change both together. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true">
+        <shape>
+            <stroke android:width="4dp" android:color="@color/text" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+    <item android:drawable="@android:color/transparent" />
+</selector>

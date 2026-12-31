@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">JustPressOK</string>
+    <string name="numbered_tile" translatable="false">%1$d.  %2$s</string>
+    <string name="please_wait">One moment …</string>
+    <string name="no_internet">No internet. The picture will come back by itself.</string>
+    <string name="stream_problem">The channel is not responding. Trying again …</string>
+    <string name="tile_unavailable">%1$s is not available right now.</string>
+    <string name="home_empty">Nothing has been set up yet.</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="setup_title">Set up tiles</string>
+    <string name="setup_help">To come back here, press this on the home screen: up, up, down, down, left, right, left, right.</string>
+    <string name="add_tile">Add tile</string>
+    <string name="installed_app">Installed app</string>
+    <string name="live_stream">Live stream</string>
+    <string name="address_hint">Address of the stream (https, .m3u8)</string>
+    <string name="address_invalid">This address does not work. It must start with https and point to an .m3u8 file.</string>
+    <string name="name">Name</string>
+    <string name="rename">Rename</string>
+    <string name="move_forward">Move forward</string>
+    <string name="move_back">Move back</string>
+    <string name="remove">Remove</string>
+    <string name="tiles_full">There is room for %1$d tiles.</string>
+    <string name="device_settings">Device settings</string>
+    <string name="settings_unavailable">The settings cannot be opened.</string>
+    <string name="done">Done</string>
+    <string name="home_button_service">Brings your tiles back when the Home button is pressed. It cannot read what is on the screen.</string>
+    <string name="amazon_home">Amazon home screen (10 minutes)</string>
+    <string name="amazon_home_unavailable">The Amazon home screen cannot be opened.</string>
+    <string name="web_page">Web page</string>
+    <string name="page_address_hint">Address of the page (https)</string>
+    <string name="page_address_invalid">This address does not work. It must start with https.</string>
+    <string name="look">Look: %1$s</string>
+    <string name="look_classic">Classic</string>
+    <string name="look_modern">Modern</string>
+    <string name="background">Background: %1$s</string>
+    <string name="background_plain">Plain</string>
+    <string name="background_gigantes">Los Gigantes</string>
+    <string name="background_rambla">Natural pool</string>
+    <string name="background_cliffs">Cliffs</string>
+    <string name="background_anaga">Anaga lighthouse</string>
+    <string name="logo">Logo</string>
+    <string name="logo_title">Logo for %1$s</string>
+    <string name="no_logo">No logo</string>
+    <string name="logo_searching">Searching Wikipedia …</string>
+    <string name="logo_nothing">Wikipedia has no picture for this name.</string>
+    <string name="logo_error">Wikipedia does not answer right now. Try again later.</string>
+    <string name="try_again">Try again</string>
+    <string name="logo_not_saved">The logo could not be saved.</string>
+    <string name="start_channel">Start channel</string>
+    <string name="start_channel_hint">Channel number (empty: open the app as usual)</string>
+    <string name="start_channel_invalid">Please enter a channel number from 1 to 9999.</string>
+</resources>

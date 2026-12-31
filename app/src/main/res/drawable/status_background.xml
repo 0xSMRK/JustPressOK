@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- For a line of text that can have the focus, but is not a button: no box without the focus. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/tile_background" android:state_focused="true" />
+    <item android:drawable="@android:color/transparent" />
+</selector>

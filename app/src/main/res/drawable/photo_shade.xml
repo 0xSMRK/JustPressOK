@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lies on a background photo. #101418 at 45 % everywhere, and more of it at the top: even on a
+     pure white photo the clock keeps a contrast of at least 7:1. Angle 270 runs downwards. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <solid android:color="#73101418" />
+        </shape>
+    </item>
+    <item
+        android:gravity="top|fill_horizontal"
+        android:height="160dp">
+        <shape>
+            <gradient
+                android:angle="270"
+                android:centerColor="#80101418"
+                android:endColor="#00101418"
+                android:startColor="#99101418" />
+        </shape>
+    </item>
+</layer-list>
